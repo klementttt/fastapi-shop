@@ -9,7 +9,7 @@ engine = create_engine(  # Соединение с базой данных
 )
 
 SessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine) #штамповщик сессий
-Base = declarative_base()
+Base = declarative_base()   
 
 def get_db():
     db = SessionLocal()
